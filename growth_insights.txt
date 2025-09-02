@@ -1,0 +1,38 @@
+Growth Insights
+=================
+
+Average Quick Ratio: 1.06
+Peak WAU: 4014 (in w41)
+
+The business is growing overall (more new+resurrected than churned).
+
+Weeks with higher churn than acquisition:
+- w2: Churned=828, New+Resurrected=723
+- w6: Churned=714, New+Resurrected=676
+- w9: Churned=1036, New+Resurrected=956
+- w11: Churned=890, New+Resurrected=815
+- w14: Churned=989, New+Resurrected=960
+- w15: Churned=936, New+Resurrected=838
+- w17: Churned=860, New+Resurrected=839
+- w19: Churned=819, New+Resurrected=788
+- w21: Churned=923, New+Resurrected=812
+- w23: Churned=815, New+Resurrected=762
+- w24: Churned=769, New+Resurrected=684
+- w25: Churned=731, New+Resurrected=723
+- w27: Churned=759, New+Resurrected=757
+- w28: Churned=790, New+Resurrected=680
+- w29: Churned=783, New+Resurrected=553
+- w30: Churned=644, New+Resurrected=484
+- w31: Churned=513, New+Resurrected=480
+- w32: Churned=581, New+Resurrected=486
+- w33: Churned=576, New+Resurrected=548
+- w35: Churned=707, New+Resurrected=660
+- w37: Churned=851, New+Resurrected=769
+- w42: Churned=1269, New+Resurrected=703
+- w43: Churned=1003, New+Resurrected=704
+- w45: Churned=909, New+Resurrected=782
+- w50: Churned=1081, New+Resurrected=972
+- w52: Churned=1037, New+Resurrected=1004
+- w53: Churned=1053, New+Resurrected=1026
+- w55: Churned=1098, New+Resurrected=995
+- w56: Churned=1020, New+Resurrected=910
